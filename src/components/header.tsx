@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Icons } from './icons';
+import { Button } from './ui/button';
 
 export function Header() {
   return (
@@ -12,10 +13,13 @@ export function Header() {
             Free Credit
           </span>
         </Link>
-        <Avatar>
-          <AvatarImage src="https://placehold.co/40x40.png" alt="User Avatar" />
-          <AvatarFallback>U</AvatarFallback>
-        </Avatar>
+        <div className="flex items-center gap-4">
+          <Button>Click Here</Button>
+          <Avatar>
+            <AvatarImage src="https://placehold.co/40x40.png" alt="User Avatar" />
+            <AvatarFallback>U</AvatarFallback>
+          </Avatar>
+        </div>
       </div>
     </header>
   );
