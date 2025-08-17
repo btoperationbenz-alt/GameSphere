@@ -131,10 +131,10 @@ export default function Home() {
         <div className="container mx-auto px-4 py-8 md:px-6 lg:py-16">
           <div className="text-center">
             <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl">
-              Free Credit of Online Games
+              Your Universe of Online Games
             </h1>
             <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-muted-foreground">
-              Discover, play, and get lost in the world of online gaming. Find your next adventure with our curated selections and AI-powered recommendations.
+              Enjoy the best Free Credit Online Games in Papua New Guinea. Play exciting slots, casino games, and mobile adventures with free bonuses and rewards. Sign up today to claim your free game credit and start your winning journey!
             </p>
           </div>
           
