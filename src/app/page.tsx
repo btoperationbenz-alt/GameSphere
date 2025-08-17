@@ -1,6 +1,5 @@
 import { Header } from '@/components/header';
 import { GameShowcase } from '@/components/game-showcase';
-import { Recommendations } from '@/components/recommendations';
 import { NewsFeed } from '@/components/news-feed';
 import { Footer } from '@/components/footer';
 import type { Game, NewsArticle } from '@/lib/types';
@@ -536,7 +535,6 @@ export default function Home() {
           </div>
           
           <GameShowcase games={featuredGames} />
-          <Recommendations />
           <NewsFeed articles={newsArticles} />
         </div>
       </main>
