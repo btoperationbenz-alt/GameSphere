@@ -1,4 +1,4 @@
-export type GameGenre = 'Strategy' | 'Action' | 'Puzzle' | 'RPG' | 'Sports';
+export type GameGenre = 'Strategy' | 'Action' | 'Puzzle' | 'RPG' | 'Sports' | 'Slots';
 
 export interface Game {
   id: number;
