@@ -41,9 +41,9 @@ const featuredGames: Game[] = [
   },
   {
     id: 4,
-    title: 'Baldur\'s Gate 3',
+    title: 'JILI',
     genre: 'RPG',
-    description: 'Gather your party and return to the Forgotten Realms in a tale of fellowship and betrayal.',
+    description: 'JILI – Popular online slots and casino games loved by players in Papua New Guinea.',
     imageUrl: 'https://placehold.co/600x400.png',
     imageHint: 'fantasy adventurers group',
     link: '#',
