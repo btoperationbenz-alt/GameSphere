@@ -23,7 +23,7 @@ export function GameShowcase({ games }: GameShowcaseProps) {
   return (
     <section id="featured-games" className="py-16 sm:py-24">
       <div className="flex flex-col items-center gap-4 text-center">
-        <h2 className="font-headline text-3xl font-bold tracking-tight md:text-4xl">Featured Games</h2>
+        <h2 className="font-headline text-3xl font-bold tracking-tight md:text-4xl">Free Credit Games</h2>
         <p className="max-w-2xl text-muted-foreground">
           Check out our hand-picked selection of the most popular and exciting games available right now.
         </p>
