@@ -22,13 +22,6 @@ export function GameShowcase({ games }: GameShowcaseProps) {
 
   return (
     <section id="featured-games" className="py-16 sm:py-24">
-      <div className="flex flex-col items-center gap-4 text-center">
-        <h2 className="font-headline text-3xl font-bold tracking-tight md:text-4xl">Featured Games</h2>
-        <p className="max-w-2xl text-muted-foreground">
-         Check out our hand-picked selection of the most popular and exciting games available right now.
-        </p>
-      </div>
-
       <div className="my-8 flex flex-wrap items-center justify-center gap-2">
         {categories.map((category) => (
           <Button
@@ -42,7 +35,14 @@ export function GameShowcase({ games }: GameShowcaseProps) {
         ))}
       </div>
 
-      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      <div className="flex flex-col items-center gap-4 text-center">
+        <h2 className="font-headline text-3xl font-bold tracking-tight md:text-4xl">Free Credit Games</h2>
+        <p className="max-w-2xl text-muted-foreground">
+         Enjoy our curated selection of the most popular online games in Papua New Guinea, with Free Credit rewards to make your gameplay even more exciting.
+        </p>
+      </div>
+      
+      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 mt-8">
         {filteredGames.map((game) => (
           <GameCard key={game.id} game={game} />
         ))}
