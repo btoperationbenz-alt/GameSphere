@@ -7,35 +7,42 @@ import { Button } from './ui/button';
 import { cn } from '@/lib/utils';
 import { Separator } from './ui/separator';
 
-const categories: (GameGenre | 'All')[] = ['All', 'Strategy', 'Action', 'Puzzle', 'RPG', 'Sports'];
+const categories = ['SLOT', 'LIVE', 'SPORT', 'OTHER'];
 
 interface GameShowcaseProps {
   games: Game[];
 }
 
 export function GameShowcase({ games }: GameShowcaseProps) {
-  const [activeCategory, setActiveCategory] = useState<GameGenre | 'All'>('All');
+  const [activeCategory, setActiveCategory] = useState<string>('SLOT');
 
-  const filteredGames = games.filter(
-    (game) => activeCategory === 'All' || game.genre === activeCategory
-  );
+  const filteredGames = games.filter((game) => {
+    if (activeCategory === 'OTHER') {
+        return !['Strategy', 'Action', 'Puzzle', 'RPG', 'Sports'].includes(game.genre);
+    }
+    // A simple mapping for the other categories. This can be expanded.
+    if (activeCategory === 'SPORT') return game.genre === 'Sports';
+    if (activeCategory === 'SLOT') return ['Action', 'RPG'].includes(game.genre); // Example mapping
+    if (activeCategory === 'LIVE') return ['Strategy', 'Puzzle'].includes(game.genre); // Example mapping
+    
+    return true;
+  });
 
   return (
     <section id="featured-games" className="py-16 sm:py-24">
-      <div className="my-8 flex flex-wrap items-center justify-center gap-2">
-        {categories.map((category) => (
-          <Button
-            key={category}
-            variant={activeCategory === category ? 'default' : 'outline'}
-            onClick={() => setActiveCategory(category)}
-            className="rounded-full"
-          >
-            {category}
-          </Button>
-        ))}
-      </div>
-
-      <div className="flex flex-col items-center gap-4 text-center">
+       <div className="flex flex-col items-center gap-4 text-center">
+        <div className="my-8 flex flex-wrap items-center justify-center gap-2">
+          {categories.map((category) => (
+            <Button
+              key={category}
+              variant={activeCategory === category ? 'default' : 'outline'}
+              onClick={() => setActiveCategory(category)}
+              className="rounded-full"
+            >
+              {category}
+            </Button>
+          ))}
+        </div>
         <h2 className="font-headline text-3xl font-bold tracking-tight md:text-4xl">Free Credit Games</h2>
         <p className="max-w-2xl text-muted-foreground">
          Enjoy our curated selection of the most popular online games in Papua New Guinea, with Free Credit rewards to make your gameplay even more exciting.
