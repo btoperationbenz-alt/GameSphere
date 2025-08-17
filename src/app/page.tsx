@@ -2,14 +2,15 @@ import { Header } from '@/components/header';
 import { GameShowcase } from '@/components/game-showcase';
 import { NewsFeed } from '@/components/news-feed';
 import { Footer } from '@/components/footer';
+import { AboutUs } from '@/components/about-us';
 import type { Game, NewsArticle } from '@/lib/types';
 
 const featuredGames: Game[] = [
   {
     id: 1,
-    title: 'Apex Legends',
+    title: '918Kaya',
     genre: 'Slots',
-    description: 'A free-to-play battle royale-hero shooter game where legendary characters battle for glory in Papua New Guinea.',
+    description: '918Kaya – A trusted online gaming platform in Papua New Guinea, offering popular slots and casino games with a safe and fun experience.',
     imageUrl: 'https://placehold.co/600x400.png',
     imageHint: 'online slots jackpot',
     link: '#',
@@ -18,9 +19,9 @@ const featuredGames: Game[] = [
   },
   {
     id: 2,
-    title: 'Baldur\'s Gate 3',
+    title: 'JILI',
     genre: 'Slots',
-    description: 'Gather your party and return to the Forgotten Realms in a tale of fellowship and betrayal, now available for players in Papua New Guinea.',
+    description: 'JILI – Popular online slots and casino games loved by players in Papua New Guinea.',
     imageUrl: 'https://placehold.co/600x400.png',
     imageHint: 'colorful slot machine',
     link: '#',
@@ -490,6 +491,50 @@ const featuredGames: Game[] = [
     platforms: ['web', 'windows'],
     rating: 4.7,
   },
+  {
+    id: 45,
+    title: 'AG Gaming',
+    genre: 'Strategy',
+    description: 'Experience top-tier live casino games with AG Gaming, a favorite in Papua New Guinea.',
+    imageUrl: 'https://placehold.co/600x400.png',
+    imageHint: 'luxury casino table',
+    link: '#',
+    platforms: ['web', 'apple'],
+    rating: 4.8,
+  },
+  {
+    id: 46,
+    title: 'BG Gaming',
+    genre: 'Strategy',
+    description: 'Enjoy a premium live gaming experience with BG Gaming, now available in Papua New Guinea.',
+    imageUrl: 'https://placehold.co/600x400.png',
+    imageHint: 'professional card dealer',
+    link: '#',
+    platforms: ['web'],
+    rating: 4.7,
+  },
+  {
+    id: 47,
+    title: 'SV388',
+    genre: 'Sports',
+    description: 'Bet on exciting live cockfighting matches with SV388, a popular choice in Papua New Guinea.',
+    imageUrl: 'https://placehold.co/600x400.png',
+    imageHint: 'rooster fight action',
+    link: '#',
+    platforms: ['web'],
+    rating: 4.6,
+  },
+  {
+    id: 48,
+    title: 'TF Gaming',
+    genre: 'Action',
+    description: 'Engage in thrilling E-Sports battles with TF Gaming, a leading platform in Papua New Guinea.',
+    imageUrl: 'https://placehold.co/600x400.png',
+    imageHint: 'esports competition stage',
+    link: '#',
+    platforms: ['web', 'windows'],
+    rating: 4.8,
+  },
 ];
 
 const newsArticles: NewsArticle[] = [
@@ -544,11 +589,10 @@ export default function Home() {
           
           <GameShowcase games={featuredGames} />
           <NewsFeed articles={newsArticles} />
+          <AboutUs />
         </div>
       </main>
       <Footer />
     </div>
   );
 }
-
-    
