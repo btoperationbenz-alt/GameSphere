@@ -7,9 +7,9 @@ import type { Game, NewsArticle } from '@/lib/types';
 const featuredGames: Game[] = [
   {
     id: 1,
-    title: '918Kaya',
+    title: 'Apex Legends',
     genre: 'Slots',
-    description: 'A top choice for slot lovers in Papua New Guinea, offering a huge selection of games and massive jackpots.',
+    description: 'A free-to-play battle royale-hero shooter game where legendary characters battle for glory in Papua New Guinea.',
     imageUrl: 'https://placehold.co/600x400.png',
     imageHint: 'online slots jackpot',
     link: '#',
@@ -18,9 +18,9 @@ const featuredGames: Game[] = [
   },
   {
     id: 2,
-    title: 'JILI',
+    title: 'Baldur\'s Gate 3',
     genre: 'Slots',
-    description: 'Experience vibrant and engaging slot games from JILI, a favorite among players in Papua New Guinea.',
+    description: 'Gather your party and return to the Forgotten Realms in a tale of fellowship and betrayal, now available for players in Papua New Guinea.',
     imageUrl: 'https://placehold.co/600x400.png',
     imageHint: 'colorful slot machine',
     link: '#',
@@ -495,27 +495,35 @@ const featuredGames: Game[] = [
 const newsArticles: NewsArticle[] = [
   {
     id: 1,
-    title: 'E-Sports World Championship Announced for this Winter',
-    snippet: 'The annual e-sports world championship will be held in Seoul, with a record-breaking prize pool of $10 million.',
+    title: 'The Ultimate Guide to Winning at Online Slots in Papua New Guinea',
+    snippet: 'Discover tips and tricks from the pros to maximize your winnings on the most popular slot games available in Papua New Guinea.',
     date: '2 hours ago',
     link: '#',
-    category: 'E-Sports'
+    category: 'SLOT'
   },
   {
     id: 2,
-    title: 'New "Voidfall" Expansion Adds Galactic Council',
-    snippet: 'The new expansion for the hit strategy game "Voidfall" introduces new political mechanics and ship customization options.',
+    title: 'Live Casino Gaming Takes Papua New Guinea by Storm',
+    snippet: 'Experience the thrill of a real casino from home. We explore the rise of live dealer games and what makes them so popular in Papua New Guinea.',
     date: '1 day ago',
     link: '#',
-    category: 'Updates'
+    category: 'LIVE'
   },
   {
     id: 3,
-    title: 'Top 5 Indie Games to Watch in the Coming Months',
-    snippet: 'From cozy farming sims to challenging puzzle games, here are the indie titles that should be on your radar.',
+    title: 'Top Sports Betting Markets for Football Fans in Papua New Guinea',
+    snippet: 'Get ready for the season with our guide to the best sports betting markets for football, tailored for fans in Papua New Guinea.',
     date: '3 days ago',
     link: '#',
-    category: 'Features'
+    category: 'SPORT'
+  },
+  {
+    id: 4,
+    title: 'E-Sports Championships Offer Record Prize Pool for Papua New Guinea Players',
+    snippet: 'The latest global E-Sports tournament features a massive prize pool, with several top contenders from Papua New Guinea expected to compete.',
+    date: '5 days ago',
+    link: '#',
+    category: 'OTHER'
   }
 ];
 
@@ -542,3 +550,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
