@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'GameSphere',
+  title: 'Free Credit',
   description: 'Your universe of online games',
 };
 

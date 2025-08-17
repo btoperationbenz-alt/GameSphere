@@ -11,7 +11,7 @@ export function Header() {
         <Link href="/" className="mr-6 flex items-center space-x-2">
           <Icons.logo className="h-6 w-6 text-primary" />
           <span className="font-headline text-2xl font-bold">
-            GameSphere
+            Free Credit
           </span>
         </Link>
         <div className="relative flex-1">
