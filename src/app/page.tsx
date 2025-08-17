@@ -480,6 +480,17 @@ const featuredGames: Game[] = [
     platforms: ['web'],
     rating: 4.6,
   },
+  {
+    id: 44,
+    title: 'IA E-Sports',
+    genre: 'Action',
+    description: 'Engage in competitive e-sports action with IA E-Sports, a premier choice for gamers in Papua New Guinea.',
+    imageUrl: 'https://placehold.co/600x400.png',
+    imageHint: 'esports logo gaming',
+    link: '#',
+    platforms: ['web', 'windows'],
+    rating: 4.7,
+  },
 ];
 
 const newsArticles: NewsArticle[] = [
