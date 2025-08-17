@@ -19,9 +19,9 @@ const featuredGames: Game[] = [
   },
   {
     id: 2,
-    title: 'Apex Legends',
+    title: '918kaya',
     genre: 'Action',
-    description: 'A free-to-play battle royale-hero shooter game where legendary characters battle for glory.',
+    description: '918Kaya – A trusted online gaming platform in Papua New Guinea, offering popular slots and casino games with a safe and fun experience.',
     imageUrl: 'https://placehold.co/600x400.png',
     imageHint: 'futuristic soldiers action',
     link: '#',
@@ -461,10 +461,10 @@ export default function Home() {
         <div className="container mx-auto px-4 py-8 md:px-6 lg:py-16">
           <div className="text-center">
             <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl">
-              Your Universe of Online Games
+              Free Credit of Online Games
             </h1>
             <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-muted-foreground">
-              Discover, play, and get lost in the world of online gaming. Find your next adventure with our curated selections and AI-powered recommendations.
+              Enjoy the best Free Credit Online Games in Papua New Guinea. Play exciting slots, casino games, and mobile adventures with free bonuses and rewards. Sign up today to claim your free game credit and start your winning journey!
             </p>
           </div>
           
