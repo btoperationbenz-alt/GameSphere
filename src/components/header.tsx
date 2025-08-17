@@ -10,7 +10,7 @@ export function Header() {
         <Link href="/" className="flex items-center space-x-2">
           <Icons.logo className="h-6 w-6 text-primary" />
           <span className="font-headline text-2xl font-bold">
-            Free Credit
+            WINTRU FREE CREDIT
           </span>
         </Link>
         <div className="flex items-center gap-4">

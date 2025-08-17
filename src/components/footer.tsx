@@ -9,11 +9,11 @@ export function Footer() {
           <div className="flex items-center space-x-2">
             <Icons.logo className="h-6 w-6 text-primary" />
             <span className="font-headline text-xl font-bold">
-              Free Credit
+              WINTRU FREE CREDIT
             </span>
           </div>
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Free Credit, Inc. All rights reserved.
+            © {new Date().getFullYear()} WINTRU FREE CREDIT, Inc. All rights reserved.
           </p>
           <div className="flex items-center space-x-4">
             <Link href="#" className="text-sm text-muted-foreground hover:text-foreground">

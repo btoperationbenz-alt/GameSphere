@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Free Credit',
+  title: 'WINTRU FREE CREDIT',
   description: 'Your universe of online games',
 };
 
