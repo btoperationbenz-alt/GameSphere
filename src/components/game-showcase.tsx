@@ -18,7 +18,7 @@ export function GameShowcase({ games }: GameShowcaseProps) {
 
   const filteredGames = games.filter((game) => {
     if (activeCategory === 'OTHER') {
-        return !['Strategy', 'Action', 'Puzzle', 'RPG', 'Sports', 'Slots'].includes(game.genre);
+        return !['Strategy', 'Puzzle', 'RPG', 'Sports', 'Slots'].includes(game.genre);
     }
     // A simple mapping for the other categories. This can be expanded.
     if (activeCategory === 'SPORT') return game.genre === 'Sports';
