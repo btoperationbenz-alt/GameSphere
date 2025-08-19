@@ -18,12 +18,12 @@ export function GameShowcase({ games }: GameShowcaseProps) {
 
   const filteredGames = games.filter((game) => {
     if (activeCategory === 'OTHER') {
-        return !['Strategy', 'Puzzle', 'RPG', 'Sports', 'Slots'].includes(game.genre);
+        return !['Strategy', 'Action', 'Puzzle', 'RPG', 'Sports', 'Slots'].includes(game.genre);
     }
     // A simple mapping for the other categories. This can be expanded.
     if (activeCategory === 'SPORT') return game.genre === 'Sports';
     if (activeCategory === 'SLOT') return game.genre === 'Slots';
-    if (activeCategory === 'LIVE') return ['Strategy', 'Puzzle'].includes(game.genre); // Example mapping
+    if (activeCategory === 'LIVE') return ['Strategy', 'Puzzle', 'Action'].includes(game.genre); // Example mapping
     
     return true;
   });
@@ -31,6 +31,7 @@ export function GameShowcase({ games }: GameShowcaseProps) {
   return (
     <section id="featured-games" className="py-16 sm:py-24">
        <div className="flex flex-col items-center gap-4 text-center">
+        <Button size="lg" className="mb-4">Download Wintru</Button>
         <h2 className="font-headline text-3xl font-bold tracking-tight md:text-4xl">Wintru Games</h2>
         <p className="max-w-2xl text-muted-foreground">
          Enjoy our curated selection of the most popular online games in Papua New Guinea, with Free Credit rewards to make your gameplay even more exciting.
