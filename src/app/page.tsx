@@ -526,6 +526,70 @@ const newsArticles: NewsArticle[] = [
     date: '5 days ago',
     link: '#',
     category: 'OTHER'
+  },
+  {
+    id: 5,
+    title: 'Unlocking the Secrets of High-Volatility Slots',
+    snippet: 'Learn how to manage your bankroll and chase big wins on high-volatility slot games, a favorite among thrill-seekers in Papua New Guinea.',
+    date: '1 day ago',
+    link: '#',
+    category: 'SLOT'
+  },
+  {
+    id: 6,
+    title: 'Progressive Jackpot Slots: Your Guide to Life-Changing Wins',
+    snippet: 'Dreaming of a massive payout? This guide explains how progressive jackpot slots work and which games offer the biggest prizes in Papua New Guinea.',
+    date: '2 days ago',
+    link: '#',
+    category: 'SLOT'
+  },
+  {
+    id: 7,
+    title: 'The Best Mobile Slots for Gaming on the Go in Papua New Guinea',
+    snippet: 'Never miss a spin! We review the top mobile-optimized slot games that you can enjoy anywhere, anytime in Papua New Guinea.',
+    date: '3 days ago',
+    link: '#',
+    category: 'SLOT'
+  },
+  {
+    id: 8,
+    title: 'Exploring the Most Popular Slot Themes in Papua New Guinea',
+    snippet: 'From ancient myths to jungle adventures, we dive into the slot themes that have captured the hearts of players across Papua New Guinea.',
+    date: '4 days ago',
+    link: '#',
+    category: 'SLOT'
+  },
+  {
+    id: 9,
+    title: 'How to Claim and Use Free Spins on Online Slots',
+    snippet: 'Free spins are a great way to boost your gameplay. Learn how to find the best free spin offers and make the most of them in Papua New Guinea.',
+    date: '5 days ago',
+    link: '#',
+    category: 'SLOT'
+  },
+  {
+    id: 10,
+    title: 'A Beginner\'s Guide to Understanding Slot Paylines',
+    snippet: 'New to online slots? This guide breaks down everything you need to know about paylines, so you can spin with confidence in Papua New Guinea.',
+    date: '6 days ago',
+    link: '#',
+    category: 'SLOT'
+  },
+  {
+    id: 11,
+    title: 'The Rise of Megaways Slots in the Papua New Guinea Market',
+    snippet: 'Megaways slots offer thousands of ways to win. Find out why this innovative mechanic is becoming a must-try for slot enthusiasts in Papua New Guinea.',
+    date: '1 week ago',
+    link: '#',
+    category: 'SLOT'
+  },
+  {
+    id: 12,
+    title: 'Top 5 Slot Games with the Highest RTP for Players in Papua New Guinea',
+    snippet: 'Get the best bang for your buck! We list the top 5 slot games with the highest Return to Player (RTP) percentages available in Papua New Guinea.',
+    date: '1 week ago',
+    link: '#',
+    category: 'SLOT'
   }
 ];
 
