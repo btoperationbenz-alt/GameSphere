@@ -32,7 +32,7 @@ export function GameCard({ game }: GameCardProps) {
             data-ai-hint={game.imageHint}
             width={600}
             height={400}
-            className="aspect-[3/2] w-full object-cover"
+            className="aspect-[3/2] w-full object-contain"
           />
         </Link>
       </CardHeader>
