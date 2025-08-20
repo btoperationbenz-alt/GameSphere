@@ -6,6 +6,7 @@ import { GameCard } from './game-card';
 import { Button } from './ui/button';
 import { cn } from '@/lib/utils';
 import { Separator } from './ui/separator';
+import Link from 'next/link';
 
 const categories = ['SLOT', 'LIVE', 'SPORT', 'OTHER'];
 
@@ -35,7 +36,9 @@ export function GameShowcase({ games }: GameShowcaseProps) {
   return (
     <section id="featured-games" className="py-16 sm:py-24">
        <div className="flex flex-col items-center gap-4 text-center">
-        <Button size="lg" className="mb-4">Download Wintru</Button>
+        <Button size="lg" className="mb-4" asChild>
+          <Link href="https://heylink.me/truspin">Download Wintru</Link>
+        </Button>
         <h2 className="font-headline text-3xl font-bold tracking-tight md:text-4xl">Wintru Games</h2>
         <p className="max-w-2xl text-muted-foreground">
          Enjoy our curated selection of the most popular online games in Papua New Guinea, with Free Credit rewards to make your gameplay even more exciting.
