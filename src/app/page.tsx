@@ -493,17 +493,6 @@ const featuredGames: Game[] = [
     rating: 4.7,
   },
   {
-    id: 47,
-    title: 'SV388',
-    genre: 'Sports',
-    description: 'Bet on exciting live cockfighting matches with SV388, a popular choice in Papua New Guinea.',
-    imageUrl: 'https://placehold.co/600x400.png',
-    imageHint: 'rooster fight action',
-    link: '#',
-    platforms: ['web'],
-    rating: 4.6,
-  },
-  {
     id: 48,
     title: 'TF Gaming',
     genre: 'Action',
