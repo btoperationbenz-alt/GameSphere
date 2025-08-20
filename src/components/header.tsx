@@ -14,7 +14,9 @@ export function Header() {
           </span>
         </Link>
         <div className="flex items-center gap-4">
-          <Button>Click Here</Button>
+          <Button asChild>
+            <Link href="https://heylink.me/truspin">Click Here</Link>
+          </Button>
           <Avatar>
             <AvatarImage src="https://res.cloudinary.com/ddoewyjwc/image/upload/v1755673994/Screenshot_2025-08-20_141224_zqmdse.png" alt="User Avatar" />
             <AvatarFallback>U</AvatarFallback>
