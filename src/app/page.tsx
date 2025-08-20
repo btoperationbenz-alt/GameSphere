@@ -590,6 +590,70 @@ const newsArticles: NewsArticle[] = [
     date: '1 week ago',
     link: '#',
     category: 'SLOT'
+  },
+  {
+    id: 13,
+    title: 'The Future of Live Casino: Trends to Watch in Papua New Guinea',
+    snippet: 'From VR to interactive game shows, discover the future of live casino entertainment and what\'s next for players in Papua New Guinea.',
+    date: '2 days ago',
+    link: '#',
+    category: 'LIVE'
+  },
+  {
+    id: 14,
+    title: 'How to Master Live Blackjack: A Strategy Guide',
+    snippet: 'Improve your odds and play like a pro with our comprehensive guide to live blackjack strategies, tailored for players in Papua New Guinea.',
+    date: '4 days ago',
+    link: '#',
+    category: 'LIVE'
+  },
+  {
+    id: 15,
+    title: 'The Social Side of Live Poker: Playing with Friends in Papua New Guinea',
+    snippet: 'Discover how to set up private tables and enjoy a social game of live poker with friends, no matter where you are in Papua New Guinea.',
+    date: '6 days ago',
+    link: '#',
+    category: 'LIVE'
+  },
+  {
+    id: 16,
+    title: 'Live Baccarat Trends: What\'s Hot in Papua New Guinea',
+    snippet: 'Explore the latest variations and features in live baccarat that are captivating players across Papua New Guinea.',
+    date: '1 week ago',
+    link: '#',
+    category: 'LIVE'
+  },
+  {
+    id: 17,
+    title: 'Understanding the Role of the Live Dealer in Online Casinos',
+    snippet: 'Learn about the training and technology that bring professional live dealers to your screen in Papua New Guinea.',
+    date: '1 week ago',
+    link: '#',
+    category: 'LIVE'
+  },
+  {
+    id: 18,
+    title: 'Top 5 Live Roulette Strategies for Players in Papua New Guinea',
+    snippet: 'Spin your way to success with these top strategies for live roulette, designed to help you make smarter bets in Papua New Guinea.',
+    date: '2 weeks ago',
+    link: '#',
+    category: 'LIVE'
+  },
+  {
+    id: 19,
+    title: 'The Evolution of Live Game Shows in Online Casinos',
+    snippet: 'From Dream Catcher to Monopoly Live, we trace the rise of live game shows and why they\'re a hit in Papua New Guinea.',
+    date: '2 weeks ago',
+    link: '#',
+    category: 'LIVE'
+  },
+  {
+    id: 20,
+    title: 'Live Casino Etiquette: Tips for a Better Gaming Experience',
+    snippet: 'Ensure a fun and respectful environment for everyone with our guide to live casino etiquette for players in Papua New Guinea.',
+    date: '3 weeks ago',
+    link: '#',
+    category: 'LIVE'
   }
 ];
 
