@@ -492,17 +492,6 @@ const featuredGames: Game[] = [
     platforms: ['web', 'windows'],
     rating: 4.7,
   },
-  {
-    id: 48,
-    title: 'TF Gaming',
-    genre: 'Action',
-    description: 'Engage in thrilling E-Sports battles with TF Gaming, a leading platform in Papua New Guinea.',
-    imageUrl: 'https://placehold.co/600x400.png',
-    imageHint: 'esports competition stage',
-    link: '#',
-    platforms: ['web', 'windows'],
-    rating: 4.8,
-  },
 ];
 
 const newsArticles: NewsArticle[] = [
