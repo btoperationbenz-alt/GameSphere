@@ -486,7 +486,7 @@ const featuredGames: Game[] = [
     title: 'IA E-Sports',
     genre: 'Action',
     description: 'Engage in competitive e-sports action with IA E-Sports, a premier choice for gamers in Papua New Guinea.',
-    imageUrl: 'https://placehold.co/600x400.png',
+    imageUrl: 'https://wintru7.bet/media/8150404bf0786f27c4c77.png',
     imageHint: 'esports logo gaming',
     link: '#',
     platforms: ['web', 'windows'],
