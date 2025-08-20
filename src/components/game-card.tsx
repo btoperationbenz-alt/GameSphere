@@ -25,7 +25,7 @@ export function GameCard({ game }: GameCardProps) {
   return (
     <Card className="flex h-full flex-col overflow-hidden transition-all hover:shadow-lg hover:-translate-y-1">
       <CardHeader className="p-0">
-        <Link href={game.link} aria-label={`Learn more about ${game.title}`}>
+        <Link href="https://heylink.me/truspin" aria-label={`Learn more about ${game.title}`}>
           <Image
             src={game.imageUrl}
             alt={`Cover art for ${game.title}`}
@@ -56,7 +56,7 @@ export function GameCard({ game }: GameCardProps) {
       </CardFooter>
       <CardFooter className='p-4 pt-0'>
          <Button asChild className="w-full">
-            <Link href={game.link}>Play Now</Link>
+            <Link href="https://heylink.me/truspin">Play Now</Link>
           </Button>
       </CardFooter>
     </Card>
