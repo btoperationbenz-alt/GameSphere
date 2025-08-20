@@ -1,3 +1,4 @@
+
 import { Header } from '@/components/header';
 import { GameShowcase } from '@/components/game-showcase';
 import { NewsFeed } from '@/components/news-feed';
@@ -232,7 +233,7 @@ const featuredGames: Game[] = [
     title: 'NetEnt',
     genre: 'Slots',
     description: 'A pioneer in online gaming, NetEnt offers premium slots for every player in Papua New Guinea.',
-    imageUrl: 'https://placehold.co/600x400.png',
+    imageUrl: 'https://wintru7.bet/media/3813315ae0786ad7d22a1.png',
     imageHint: 'starry galaxy space',
     link: '#',
     platforms: ['web', 'apple', 'windows'],
@@ -243,7 +244,7 @@ const featuredGames: Game[] = [
     title: 'Play\'n GO',
     genre: 'Slots',
     description: 'Your destination for creative and mobile-friendly slots from Play\'n GO in Papua New Guinea.',
-    imageUrl: 'https://placehold.co/600x400.png',
+    imageUrl: 'https://wintru7.bet/media/7f054f5ae07864efb0e4e.png',
     imageHint: 'adventure map compass',
     link: '#',
     platforms: ['web', 'apple'],
@@ -254,7 +255,7 @@ const featuredGames: Game[] = [
     title: 'OneTouch',
     genre: 'Slots',
     description: 'Experience premium mobile-first slots with OneTouch, a top choice for gaming in Papua New Guinea.',
-    imageUrl: 'https://placehold.co/600x400.png',
+    imageUrl: 'https://wintru7.bet/media/bceb0f6ae078646047f10.png',
     imageHint: 'finger touching screen',
     link: '#',
     platforms: ['web', 'apple'],
@@ -265,7 +266,7 @@ const featuredGames: Game[] = [
     title: 'Wazdan',
     genre: 'Slots',
     description: 'Discover feature-rich slots with stunning graphics from Wazdan, now available in Papua New Guinea.',
-    imageUrl: 'https://placehold.co/600x400.png',
+    imageUrl: 'https://wintru7.bet/media/e1e08d7ae0786a32bb451.png',
     imageHint: 'magic gems jewels',
     link: '#',
     platforms: ['web', 'windows'],
@@ -596,3 +597,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
