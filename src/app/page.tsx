@@ -654,6 +654,70 @@ const newsArticles: NewsArticle[] = [
     date: '3 weeks ago',
     link: '#',
     category: 'LIVE'
+  },
+  {
+    id: 21,
+    title: 'PNG Basketball: Betting Tips for the Upcoming Season',
+    snippet: 'Get the inside scoop on the top teams and players in Papua New Guinea\'s basketball league and make smarter bets.',
+    date: '4 days ago',
+    link: '#',
+    category: 'SPORT'
+  },
+  {
+    id: 22,
+    title: 'The Thrill of Live In-Play Sports Betting in PNG',
+    snippet: 'Experience the excitement of betting on sports as the action unfolds. We cover the basics of live betting in Papua New Guinea.',
+    date: '5 days ago',
+    link: '#',
+    category: 'SPORT'
+  },
+  {
+    id: 23,
+    title: 'A Beginner\'s Guide to Horse Racing Betting in Papua New Guinea',
+    snippet: 'New to the tracks? Learn the different types of bets you can make on horse racing and increase your chances of winning.',
+    date: '1 week ago',
+    link: '#',
+    category: 'SPORT'
+  },
+  {
+    id: 24,
+    title: 'How to Read and Understand Sports Betting Odds',
+    snippet: 'Decimal, fractional, or American odds? This guide breaks down how to read betting odds for players in Papua New Guinea.',
+    date: '1 week ago',
+    link: '#',
+    category: 'SPORT'
+  },
+  {
+    id: 25,
+    title: 'Rugby League Betting: Key Strategies for PNG Fans',
+    snippet: 'Dive deep into strategies for betting on the most popular sport in Papua New Guinea, the National Rugby League.',
+    date: '2 weeks ago',
+    link: '#',
+    category: 'SPORT'
+  },
+  {
+    id: 26,
+    title: 'The Rise of E-Sports Betting: What PNG Bettors Need to Know',
+    snippet: 'E-Sports is the new frontier of betting. Find out which games are popular and how to get started with e-sports betting in PNG.',
+    date: '2 weeks ago',
+    link: '#',
+    category: 'SPORT'
+  },
+  {
+    id: 27,
+    title: 'Parlay vs. Accumulator Bets: A Guide for PNG Sports Fans',
+    snippet: 'Looking for a big payout? Learn the difference between parlay and accumulator bets and how to use them effectively.',
+    date: '3 weeks ago',
+    link: '#',
+    category: 'SPORT'
+  },
+  {
+    id: 28,
+    title: 'Top Mobile Apps for Sports Betting in Papua New Guinea',
+    snippet: 'Bet on the go with our review of the best and most reliable mobile sports betting apps available to players in PNG.',
+    date: '3 weeks ago',
+    link: '#',
+    category: 'SPORT'
   }
 ];
 
