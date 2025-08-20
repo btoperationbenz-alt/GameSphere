@@ -17,14 +17,18 @@ export function GameShowcase({ games }: GameShowcaseProps) {
   const [activeCategory, setActiveCategory] = useState<string>('SLOT');
 
   const filteredGames = games.filter((game) => {
-    if (activeCategory === 'OTHER') {
-        return !['Strategy', 'Action', 'Puzzle', 'RPG', 'Sports', 'Slots'].includes(game.genre);
+    if (activeCategory === 'SLOT') {
+      return game.genre === 'Slots';
     }
-    // A simple mapping for the other categories. This can be expanded.
-    if (activeCategory === 'SPORT') return game.genre === 'Sports';
-    if (activeCategory === 'SLOT') return game.genre === 'Slots';
-    if (activeCategory === 'LIVE') return ['Strategy', 'Puzzle', 'Action'].includes(game.genre); // Example mapping
-    
+    if (activeCategory === 'LIVE') {
+      return game.genre === 'Strategy';
+    }
+    if (activeCategory === 'SPORT') {
+      return game.genre === 'Sports';
+    }
+    if (activeCategory === 'OTHER') {
+      return !['Slots', 'Strategy', 'Sports'].includes(game.genre);
+    }
     return true;
   });
 
