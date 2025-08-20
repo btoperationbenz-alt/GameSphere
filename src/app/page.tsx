@@ -718,6 +718,118 @@ const newsArticles: NewsArticle[] = [
     date: '3 weeks ago',
     link: '#',
     category: 'SPORT'
+  },
+  {
+    id: 29,
+    title: 'Bonus Features to Look for in Online Slots',
+    snippet: 'From free spins to multipliers, learn which bonus features can significantly boost your winnings in Papua New Guinea.',
+    date: '2 days ago',
+    link: '#',
+    category: 'SLOT'
+  },
+  {
+    id: 30,
+    title: 'The Psychology of Slot Machine Design',
+    snippet: 'Ever wondered what makes slots so captivating? We explore the design elements that keep players in Papua New Guinea engaged.',
+    date: '4 days ago',
+    link: '#',
+    category: 'SLOT'
+  },
+  {
+    id: 31,
+    title: 'How to Spot a Trustworthy Online Casino in Papua New Guinea',
+    snippet: 'Your safety is paramount. Learn the key signs of a reputable online casino to ensure a secure gaming experience in Papua New Guinea.',
+    date: '1 week ago',
+    link: '#',
+    category: 'SLOT'
+  },
+  {
+    id: 32,
+    title: 'The Biggest Slot Machine Wins in History',
+    snippet: 'Get inspired by the stories of the biggest jackpot winners of all time and dream big with your next spin in Papua New Guinea.',
+    date: '1 week ago',
+    link: '#',
+    category: 'SLOT'
+  },
+  {
+    id: 33,
+    title: 'Tips for Managing Your Bankroll While Playing Slots',
+    snippet: 'Play smarter, not harder. Our guide to bankroll management will help you enjoy online slots responsibly in Papua New Guinea.',
+    date: '2 weeks ago',
+    link: '#',
+    category: 'SLOT'
+  },
+  {
+    id: 34,
+    title: 'The Difference Between Classic and Video Slots',
+    snippet: 'From three-reel classics to modern video slots, we break down the differences to help you find your perfect game in Papua New Guinea.',
+    date: '2 weeks ago',
+    link: '#',
+    category: 'SLOT'
+  },
+  {
+    id: 35,
+    title: 'Are Online Slots Rigged? Debunking the Myths',
+    snippet: 'We separate fact from fiction and explain how Random Number Generators (RNGs) ensure fair play in online slots in Papua New Guinea.',
+    date: '3 weeks ago',
+    link: '#',
+    category: 'SLOT'
+  },
+  {
+    id: 36,
+    title: 'The Art of Choosing the Right Slot Game for You',
+    snippet: 'With so many options, how do you pick? Our guide will help you choose a slot game that fits your style and budget in Papua New Guinea.',
+    date: '3 weeks ago',
+    link: '#',
+    category: 'SLOT'
+  },
+  {
+    id: 37,
+    title: 'The Rise of Mobile Gaming in Papua New Guinea',
+    snippet: 'Mobile gaming is booming. Find out which games are trending and how to get the best experience on your phone.',
+    date: '1 day ago',
+    link: '#',
+    category: 'OTHER'
+  },
+  {
+    id: 38,
+    title: 'Top 5 Puzzle Games to Sharpen Your Mind',
+    snippet: 'Challenge your brain with these addictive puzzle games, perfect for players of all ages in Papua New Guinea.',
+    date: '2 days ago',
+    link: '#',
+    category: 'OTHER'
+  },
+  {
+    id: 39,
+    title: 'Exploring the World of Indie Games in PNG',
+    snippet: 'Discover hidden gems from independent game developers that offer unique and creative gameplay experiences.',
+    date: '4 days ago',
+    link: '#',
+    category: 'OTHER'
+  },
+  {
+    id: 40,
+    title: 'How to Build a Winning Strategy in Action Games',
+    snippet: 'From mastering controls to understanding game mechanics, we cover the essentials for dominating in action games.',
+    date: '1 week ago',
+    link: '#',
+    category: 'OTHER'
+  },
+  {
+    id: 41,
+    title: 'The Best Family-Friendly Games for All Ages',
+    snippet: 'Looking for games the whole family can enjoy? We list the top family-friendly titles available in Papua New Guinea.',
+    date: '1 week ago',
+    link: '#',
+    category: 'OTHER'
+  },
+  {
+    id: 42,
+    title: 'What\'s Next for Gaming? A Look at Future Trends',
+    snippet: 'From cloud gaming to virtual reality, we explore the exciting technologies that will shape the future of gaming in Papua New Guinea.',
+    date: '2 weeks ago',
+    link: '#',
+    category: 'OTHER'
   }
 ];
 
