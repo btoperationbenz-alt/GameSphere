@@ -3,8 +3,9 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'WINTRU FREE CREDIT',
-  description: 'Your universe of online games',
+  title: 'Free Credit of Online Games',
+  description: 'Enjoy the best Free Credit Online Games in Papua New Guinea. Play exciting slots, casino games, and mobile adventures with free bonuses and rewards. Sign up today to claim your free game credit and start your winning journey!',
+  keywords: 'free credit no deposit,Free spins no deposit,free spins,free spins coin master,png free credit,free credit',
 };
 
 export default function RootLayout({
